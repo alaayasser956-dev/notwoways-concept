@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>notwoways, a different way (unofficial redesign concept)</title>
+<meta name="claude:search" content="An unofficial 3D redesign concept for the London sneaker brand notwoways. Real pairs, rebuilt in 3D from their product photographs, walk across the floor, up the wall and over the ceiling as you scroll. Includes a line-up of six shoes to spin and an archive of every drop since 2020.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="An unofficial 3D redesign concept for notwoways, built from the brand's real product photography.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="icon.svg">
+<link rel="preload" href="fonts/anybody.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<noscript><link rel="stylesheet" href="css/nojs.css"></noscript>
+</head>
+<body>
+<a class="skip" href="#archive">Skip the walk</a>
+<canvas id="gl" aria-hidden="true"></canvas>
+<header>
+  <a class="mark" href="#walk">notwoways</a>
+  <nav aria-label="Main"><a href="#line">Shoes</a><a href="#archive">Archive</a><a class="btn" href="https://www.notwoways.com/">Visit the shop</a></nav>
+</header>
+<main>
+  <section class="stage" id="walk" aria-label="The walk">
+    <div class="pin" data-drag>
+      <div class="hero"><h1>A different way.</h1><div><p>Sneakers from London that never did take the floor for granted.</p><a class="btn" href="#line">See the shoes</a></div></div>
+      <article class="cap"><img class="flat" src="media/archive/60.webp" width="560" height="400" alt=""><h2>M1 Syzygy</h2><p>Yin meets yang. Built on Model 1, the silhouette that sold out in 63 seconds.</p><a href="https://www.notwoways.com/products/syzygy-2">£130 at notwoways</a></article>
+      <article class="cap"><img class="flat" src="media/archive/02.webp" width="560" height="400" alt=""><h2>Vault Blueprint</h2><p>Foundations, reworked. Rich blue suede, going straight up.</p><a href="https://www.notwoways.com/products/vault-blueprint">£120 at notwoways</a></article>
+      <article class="cap"><img class="flat" src="media/archive/48.webp" width="560" height="400" alt=""><h2>M1 Mokka</h2><p>From a spill to a drop. The founders braked hard, a mocha hit the footwell, and a colourway came out of it.</p><a href="https://www.notwoways.com/products/mokka">£130 at notwoways</a></article>
+      <article class="cap"><img class="flat" src="media/archive/51.webp" width="560" height="400" alt=""><h2>Koyri Exuberance</h2><p>Koyri translates as “to go for a walk” in co-founder Rockwell Princely’s native Surinamese.</p><a href="https://www.notwoways.com/products/koyri">£60 at notwoways</a></article>
+      <article class="cap"><img class="flat" src="media/archive/10.webp" width="560" height="400" alt=""><h2>SX Barely Blue</h2><p>Back on the floor, in thick-cut suede and reflective 3M.</p><a href="https://www.notwoways.com/products/sx-barely-blue">£120 at notwoways</a></article>
+    </div>
+  </section>
+
+  <section class="solid worn" id="worn" aria-labelledby="worn-h">
+    <h2 id="worn-h">Now with people in them</h2>
+    <div class="people">
+      <figure><div><img src="media/photo/w-syzygy.webp" width="1000" height="1515" alt="A person with long locs in a white tee and black trousers, wearing M1 Syzygy" loading="lazy"></div><figcaption>M1 Syzygy</figcaption></figure>
+      <figure><div><img src="media/photo/w-barely.webp" width="1100" height="1597" alt="Two people in grey and white layers, both wearing SX Barely Blue" loading="lazy"></div><figcaption>SX Barely Blue</figcaption></figure>
+      <figure><div><img src="media/photo/w-mokka.webp" width="1000" height="1515" alt="A person in a black tee and long denim shorts, wearing M1 Mokka" loading="lazy"></div><figcaption>M1 Mokka</figcaption></figure>
+      <figure><div><img src="media/photo/w-blueprint.webp" width="1000" height="1552" alt="A person in a white tee and black cargo trousers, wearing Vault Blueprint" loading="lazy"></div><figcaption>Vault Blueprint</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="stage" id="turn" aria-label="Vault Blueprint up close">
+    <div class="pin">
+      <article class="note"><img src="media/photo/toe.webp" width="1000" height="1241" alt="Close view of the blue suede toe with a white NTW mark and white rope laces"><div><h2>Blue suede</h2><p>One of the brand’s most meaningful colourways, now on the Vault.</p></div></article>
+      <article class="note"><img src="media/photo/tongue.webp" width="1000" height="1241" alt="The tongue with the full NO TWO WAYS name in blue" loading="lazy"><div><h2>Full name</h2><p>Read it down through the laces, on the tongue.</p></div></article>
+      <article class="note"><img src="media/photo/heel.webp" width="1000" height="1241" alt="The black heel with NTW moulded into the rubber" loading="lazy"><div><h2>Moulded heel</h2><p>NTW in the rubber, for whoever is behind you.</p></div></article>
+      <article class="note"><img src="media/photo/sole.webp" width="1000" height="1241" alt="The outsole, with deep angular grooves" loading="lazy"><div><h2>Underneath</h2><p>Angled grooves, front to back. Handy on ceilings.</p></div></article>
+    </div>
+  </section>
+
+  <section class="stage" id="line" aria-labelledby="line-h">
+    <div class="pin" data-drag>
+      <h2 id="line-h">Take one for a spin</h2>
+      <div class="pick"><div aria-live="polite"><h3 id="p-name">Vault Blueprint</h3><p id="p-line"></p></div><div class="buy"><span id="p-price">£120</span><a class="btn" id="p-link" href="https://www.notwoways.com/products/vault-blueprint">See it at notwoways</a></div></div>
+      <div class="ctl"><button type="button" id="prev">Back</button><div id="tabs" role="group" aria-label="Choose a shoe"></div><button type="button" id="next">Next</button></div>
+    </div>
+  </section>
+
+  <section class="solid arch" id="archive" aria-labelledby="arch-h">
+    <div class="top"><h2 id="arch-h">Every way so far</h2><p>All the shoes in the notwoways catalogue, from August 2026 back to the first M1 Exuberance in August 2020.</p></div>
+    <div class="fil"><div id="fams" role="group" aria-label="Filter by model"></div><span id="count" role="status"></span></div>
+    <ul id="wall"></ul><noscript><p>The archive needs JavaScript. The full catalogue is on <a href="https://www.notwoways.com/pages/catalogue">notwoways.com</a>.</p></noscript>
+  </section>
+</main>
+<footer>
+  <img src="media/photo/lacing.webp" width="1500" height="1862" alt="Hands pulling the laces tight on a pair of Vault Blueprint" loading="lazy">
+  <div><p class="big">Pick a wall.</p><a class="btn" href="https://www.notwoways.com/">Go to notwoways.com</a>
+  <p class="fine">This is an unofficial redesign concept. It is not made by, or connected to, notwoways, and nothing is sold here. The photographs, shoe names and product facts belong to notwoways and come from notwoways.com. Prices were read in December 2026 and may have changed. The 3D shoes are reconstructions from those photographs, so small shapes will differ from the real pair.</p></div>
+</footer>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
